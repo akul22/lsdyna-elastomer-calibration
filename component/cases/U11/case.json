@@ -1,0 +1,45 @@
+{
+  "params": {
+    "case_id": "U11",
+    "speed_m_s": 2.0,
+    "diameter_mm": 30.0,
+    "height_mm": 15.0,
+    "mass_kg": 1.0,
+    "mesh_mm": 1.0,
+    "friction": 0.6,
+    "pr": 0.499,
+    "stiffness_scale": 1.0,
+    "prony": "none",
+    "elform": 2,
+    "t_end_ms": 25.0,
+    "gap_mm": 0.1,
+    "model": "Ogden N=2",
+    "vdc": 10.0,
+    "soft": 2,
+    "plate_mesh_mm": 1.0,
+    "mesh_style": "v2",
+    "bootstrap_rep": 259
+  },
+  "nodes": 6080,
+  "solids": 4680,
+  "shells": 529,
+  "hand_estimates": {
+    "shape_factor": 0.5,
+    "mu0_MPa": 0.30793342234708343,
+    "lubricated": {
+      "F_per_unit_strain_N": 652.9959297722432,
+      "linear_max_compression_mm": 9.585623965816684,
+      "linear_contact_time_ms": 15.057062915541975
+    },
+    "bonded_k0.5": {
+      "F_per_unit_strain_N": 816.244912215304,
+      "linear_max_compression_mm": 8.57364271772689,
+      "linear_contact_time_ms": 13.467446488257213
+    },
+    "bonded_k1": {
+      "F_per_unit_strain_N": 979.4938946583648,
+      "linear_max_compression_mm": 7.826629194148193,
+      "linear_contact_time_ms": 12.29404038935368
+    }
+  }
+}

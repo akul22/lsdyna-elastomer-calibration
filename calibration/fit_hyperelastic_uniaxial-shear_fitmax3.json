@@ -1,0 +1,163 @@
+{
+  "calibration_modes": [
+    "uniaxial",
+    "shear"
+  ],
+  "held_out": [
+    "biaxial"
+  ],
+  "weighting": "mode",
+  "error_measure": "relative nominal stress",
+  "units": "MPa",
+  "lam_cap": 2.0,
+  "fit_max_stretch": 3.0,
+  "models": {
+    "Mooney-Rivlin": {
+      "params": {
+        "C10": 0.14783409846847703,
+        "C01": 0.024707727481501858
+      },
+      "mu0_MPa": 0.34508365189995777,
+      "errors": {
+        "uniaxial": {
+          "rms_pct": 33.74605802073247,
+          "max_abs_pct": 63.425673056477464,
+          "rms_pct_ge_1p1": 33.74605802073247,
+          "nrmse_pct": 25.38816129412945,
+          "rms_pct_capped": 11.363391226415818,
+          "nrmse_pct_capped": 4.475701292175046
+        },
+        "biaxial": {
+          "rms_pct": 76.29215412190912,
+          "max_abs_pct": 134.50779177993942,
+          "rms_pct_ge_1p1": 79.73890613057443,
+          "nrmse_pct": 59.65514780607188,
+          "rms_pct_capped": 13.64366373975488,
+          "nrmse_pct_capped": 8.467009332654447
+        },
+        "shear": {
+          "rms_pct": 16.692312294356988,
+          "max_abs_pct": 46.859707351802385,
+          "rms_pct_ge_1p1": 10.902601346406113,
+          "nrmse_pct": 3.3820051655194825,
+          "rms_pct_capped": 15.002728919899022,
+          "nrmse_pct_capped": 6.1506609281706925
+        }
+      },
+      "drucker_stability": {
+        "uniaxial": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        },
+        "biaxial": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        },
+        "shear": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        }
+      }
+    },
+    "Ogden N=2": {
+      "params": {
+        "mu1": 0.3472356962464209,
+        "mu2": 0.007101113905581571,
+        "alpha1": 1.7098263354114716,
+        "alpha2": -3.885337383871411
+      },
+      "mu0_MPa": 0.35433681015200247,
+      "errors": {
+        "uniaxial": {
+          "rms_pct": 42.013878294540284,
+          "max_abs_pct": 72.44186192348616,
+          "rms_pct_ge_1p1": 42.013878294540284,
+          "nrmse_pct": 30.523919103884516,
+          "rms_pct_capped": 9.53375112766283,
+          "nrmse_pct_capped": 3.5753963370553095
+        },
+        "biaxial": {
+          "rms_pct": 1418.7319514751598,
+          "max_abs_pct": 3658.438051244319,
+          "rms_pct_ge_1p1": 1516.596200422227,
+          "nrmse_pct": 1286.3618979163232,
+          "rms_pct_capped": 14.572722113838704,
+          "nrmse_pct_capped": 9.663804082608118
+        },
+        "shear": {
+          "rms_pct": 16.542953154209684,
+          "max_abs_pct": 50.70468305993281,
+          "rms_pct_ge_1p1": 9.067965609783764,
+          "nrmse_pct": 2.4547240760845632,
+          "rms_pct_capped": 13.584131034257819,
+          "nrmse_pct_capped": 5.756306678343324
+        }
+      },
+      "drucker_stability": {
+        "uniaxial": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        },
+        "biaxial": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        },
+        "shear": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        }
+      }
+    },
+    "Ogden N=3": {
+      "params": {
+        "mu1": 27.518038079270394,
+        "mu2": -49.99999954579028,
+        "mu3": 22.828885299871317,
+        "alpha1": -0.405718890216134,
+        "alpha2": -0.6268213290389608,
+        "alpha3": -0.8464709431026773
+      },
+      "mu0_MPa": 0.34692383335142907,
+      "errors": {
+        "uniaxial": {
+          "rms_pct": 57.32480745333495,
+          "max_abs_pct": 87.07263245946667,
+          "rms_pct_ge_1p1": 57.32480745333495,
+          "nrmse_pct": 39.2081903384641,
+          "rms_pct_capped": 8.90977119827735,
+          "nrmse_pct_capped": 3.405497599507221
+        },
+        "biaxial": {
+          "rms_pct": 305.20957985079855,
+          "max_abs_pct": 527.6452717973896,
+          "rms_pct_ge_1p1": 325.81738552975213,
+          "nrmse_pct": 241.58946966233242,
+          "rms_pct_capped": 33.3344922945575,
+          "nrmse_pct_capped": 26.50378154816712
+        },
+        "shear": {
+          "rms_pct": 17.016410573248997,
+          "max_abs_pct": 47.596801896280525,
+          "rms_pct_ge_1p1": 11.175872164370325,
+          "nrmse_pct": 5.381738207556307,
+          "rms_pct_capped": 14.888314612428367,
+          "nrmse_pct_capped": 6.233027244076535
+        }
+      },
+      "drucker_stability": {
+        "uniaxial": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        },
+        "biaxial": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        },
+        "shear": {
+          "unstable_in_tension_above": null,
+          "unstable_in_compression_below": null
+        }
+      }
+    }
+  }
+}

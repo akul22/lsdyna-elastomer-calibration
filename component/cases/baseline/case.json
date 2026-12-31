@@ -1,0 +1,44 @@
+{
+  "params": {
+    "case_id": "fric06_v2s2",
+    "speed_m_s": 2.0,
+    "diameter_mm": 30.0,
+    "height_mm": 15.0,
+    "mass_kg": 1.0,
+    "mesh_mm": 1.0,
+    "friction": 0.6,
+    "pr": 0.499,
+    "stiffness_scale": 1.0,
+    "prony": "none",
+    "elform": 2,
+    "t_end_ms": 25.0,
+    "gap_mm": 0.1,
+    "model": "Ogden N=2",
+    "vdc": 10.0,
+    "soft": 2,
+    "plate_mesh_mm": 1.0,
+    "mesh_style": "v2"
+  },
+  "nodes": 6080,
+  "solids": 4680,
+  "shells": 529,
+  "hand_estimates": {
+    "shape_factor": 0.5,
+    "mu0_MPa": 0.34430728887355705,
+    "lubricated": {
+      "F_per_unit_strain_N": 730.1294432792453,
+      "linear_max_compression_mm": 9.065164598356233,
+      "linear_contact_time_ms": 14.239527252889106
+    },
+    "bonded_k0.5": {
+      "F_per_unit_strain_N": 912.6618040990566,
+      "linear_max_compression_mm": 8.108129707659646,
+      "linear_contact_time_ms": 12.73622036196835
+    },
+    "bonded_k1": {
+      "F_per_unit_strain_N": 1095.194164918868,
+      "linear_max_compression_mm": 7.401675900104928,
+      "linear_contact_time_ms": 11.62652531601113
+    }
+  }
+}

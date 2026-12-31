@@ -1,0 +1,12 @@
+case_id,speed_m_s,height_mm,stiffness_scale,prony,note
+D01,1,15,1,none,speed x height: elastic card
+D02,2,15,1,none,speed x height: elastic card (same deck as baseline)
+D03,3,15,1,none,speed x height: elastic card
+D04,1,20,1,none,speed x height: elastic card
+D05,2,20,1,none,speed x height: elastic card
+D06,3,20,1,none,speed x height: elastic card
+D07,2,15,0.7,none,softer compound (all Ogden mu x 0.7)
+D08,2,15,1.4,none,harder compound (all Ogden mu x 1.4)
+V01,1,15,1,br_fast,rate bound: fast polybutadiene Prony spectrum
+V02,2,15,1,br_fast,rate bound: fast polybutadiene Prony spectrum
+V03,3,15,1,br_fast,rate bound: fast polybutadiene Prony spectrum

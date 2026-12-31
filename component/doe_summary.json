@@ -1,0 +1,381 @@
+{
+  "reference": "D02",
+  "effects": {
+    "height 15 -> 20 mm": {
+      "case": "D05",
+      "peak_force_pct": -25.699184185811685,
+      "compression_pct": 26.380998234633267,
+      "COR_change": 0.0006499999999999284
+    },
+    "stiffness x0.7": {
+      "case": "D07",
+      "peak_force_pct": -6.562302272834031,
+      "compression_pct": 14.700690097897606,
+      "COR_change": 0.0010999999999999899
+    },
+    "stiffness x1.4": {
+      "case": "D08",
+      "peak_force_pct": 8.813138717096415,
+      "compression_pct": -12.826191622532512,
+      "COR_change": -0.0014500000000000624
+    },
+    "fast Prony spectrum": {
+      "case": "V02",
+      "peak_force_pct": 0.06685873637868323,
+      "compression_pct": -10.808858931150711,
+      "COR_change": -0.11914999999999998
+    },
+    "friction 0.6 -> 0.3": {
+      "case": "fric03_v2s2",
+      "peak_force_pct": -2.514592322190301,
+      "compression_pct": 2.864708714492048,
+      "COR_change": -0.023900000000000032
+    },
+    "friction 0.6 -> 1.0": {
+      "case": "fric10_v2s2",
+      "peak_force_pct": 0.1460933713276935,
+      "compression_pct": -0.643556411490942,
+      "COR_change": 0.003649999999999931
+    },
+    "mesh 1 -> 0.75 mm": {
+      "case": "mesh075",
+      "peak_force_pct": -0.556644467116274,
+      "compression_pct": 0.04654148611777931,
+      "COR_change": 0.005749999999999922
+    }
+  },
+  "rate_bracket": {
+    "1": {
+      "peak_force_pct": 5.748789875305693,
+      "compression_pct": -11.701000588581522,
+      "COR_elastic": 0.98813,
+      "COR_fast": 0.87459
+    },
+    "2": {
+      "peak_force_pct": 0.06685873637868323,
+      "compression_pct": -10.808858931150711,
+      "COR_elastic": 0.9923500000000001,
+      "COR_fast": 0.8732000000000001
+    },
+    "3": {
+      "peak_force_pct": -4.553544284424138,
+      "compression_pct": -9.670933663272097,
+      "COR_elastic": NaN,
+      "COR_fast": 0.8698333333333333
+    }
+  },
+  "cases": {
+    "vdc10": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 780.4966866191359,
+      "strain": 42.644666666666666,
+      "comp": 6.3967,
+      "COR": 0.9594,
+      "contact": 9.5699788,
+      "partial": false
+    },
+    "vdc0": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 768.9487534727859,
+      "strain": 43.15,
+      "comp": 6.4725,
+      "COR": 0.9579500000000001,
+      "contact": 9.7494695,
+      "partial": false
+    },
+    "fric0": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": NaN,
+      "strain": NaN,
+      "comp": NaN,
+      "COR": NaN,
+      "contact": NaN,
+      "partial": false
+    },
+    "fric10_ef-2": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": NaN,
+      "strain": NaN,
+      "comp": NaN,
+      "COR": NaN,
+      "contact": NaN,
+      "partial": false
+    },
+    "fric10_ef1": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 687.6583606511783,
+      "strain": 42.07533333333333,
+      "comp": 6.3113,
+      "COR": 0.8302,
+      "contact": 10.069750200000001,
+      "partial": false
+    },
+    "fric06": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": NaN,
+      "strain": NaN,
+      "comp": NaN,
+      "COR": NaN,
+      "contact": NaN,
+      "partial": false
+    },
+    "fric10": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": NaN,
+      "strain": NaN,
+      "comp": NaN,
+      "COR": NaN,
+      "contact": NaN,
+      "partial": false
+    },
+    "fric06_s2": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": NaN,
+      "strain": NaN,
+      "comp": NaN,
+      "COR": 0.99065,
+      "contact": 9.289973700000001,
+      "partial": false
+    },
+    "fric10_s2": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": NaN,
+      "strain": NaN,
+      "comp": NaN,
+      "COR": 0.9976499999999999,
+      "contact": 9.2501437,
+      "partial": false
+    },
+    "fric06_v2s2": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 805.9836815291616,
+      "strain": 41.54,
+      "comp": 6.231000000000001,
+      "COR": 0.9923500000000001,
+      "contact": 9.3200063,
+      "partial": false
+    },
+    "baseline": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 805.9836815291616,
+      "strain": 41.54,
+      "comp": 6.231000000000001,
+      "COR": 0.9923500000000001,
+      "contact": 9.3200063,
+      "partial": false
+    },
+    "mesh05": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 800.5059028578601,
+      "strain": 41.75533333333333,
+      "comp": 6.2633,
+      "COR": NaN,
+      "contact": NaN,
+      "partial": false
+    },
+    "D01": {
+      "speed": 1.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 315.88306787541586,
+      "strain": 22.653333333333332,
+      "comp": 3.398,
+      "COR": 0.98813,
+      "contact": 10.580727999999999,
+      "partial": false
+    },
+    "D02": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 805.9836815291616,
+      "strain": 41.54,
+      "comp": 6.231000000000001,
+      "COR": 0.9923500000000001,
+      "contact": 9.3200063,
+      "partial": false
+    },
+    "D03": {
+      "speed": 3.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 1579.9432187147943,
+      "strain": 56.03733333333333,
+      "comp": 8.4056,
+      "COR": NaN,
+      "contact": NaN,
+      "partial": true
+    },
+    "D04": {
+      "speed": 1.0,
+      "H": 20.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 254.642423733976,
+      "strain": 21.067500000000003,
+      "comp": 4.213500000000001,
+      "COR": 0.99385,
+      "contact": 13.050028,
+      "partial": false
+    },
+    "D05": {
+      "speed": 2.0,
+      "H": 20.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 598.8524507053964,
+      "strain": 39.374,
+      "comp": 7.8748000000000005,
+      "COR": 0.993,
+      "contact": 11.960306300000001,
+      "partial": false
+    },
+    "D06": {
+      "speed": 3.0,
+      "H": 20.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 1132.7652151261952,
+      "strain": 54.225,
+      "comp": 10.845,
+      "COR": NaN,
+      "contact": NaN,
+      "partial": true
+    },
+    "D07": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 0.7,
+      "prony": "none",
+      "F": 753.092596077502,
+      "strain": 47.64666666666667,
+      "comp": 7.147,
+      "COR": 0.99345,
+      "contact": 10.459621199999999,
+      "partial": false
+    },
+    "D08": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.4,
+      "prony": "none",
+      "F": 877.0161414194872,
+      "strain": 36.211999999999996,
+      "comp": 5.4318,
+      "COR": 0.9909,
+      "contact": 8.169632499999999,
+      "partial": false
+    },
+    "V01": {
+      "speed": 1.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "br_fast",
+      "F": 334.0425216992428,
+      "strain": 20.002666666666666,
+      "comp": 3.0004,
+      "COR": 0.87459,
+      "contact": 9.249628,
+      "partial": false
+    },
+    "V02": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "br_fast",
+      "F": 806.5225520340504,
+      "strain": 37.05,
+      "comp": 5.5575,
+      "COR": 0.8732000000000001,
+      "contact": 8.360408299999998,
+      "partial": false
+    },
+    "V03": {
+      "speed": 3.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "br_fast",
+      "F": 1507.99980458186,
+      "strain": 50.61800000000001,
+      "comp": 7.592700000000001,
+      "COR": 0.8698333333333333,
+      "contact": 7.4299992,
+      "partial": false
+    },
+    "fric03_v2s2": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 785.7164777553226,
+      "strain": 42.730000000000004,
+      "comp": 6.4095,
+      "COR": 0.96845,
+      "contact": 9.5501463,
+      "partial": false
+    },
+    "fric10_v2s2": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 807.1611702618585,
+      "strain": 41.272666666666666,
+      "comp": 6.1909,
+      "COR": 0.996,
+      "contact": 9.1804763,
+      "partial": false
+    },
+    "mesh075": {
+      "speed": 2.0,
+      "H": 15.0,
+      "scale": 1.0,
+      "prony": "none",
+      "F": 801.4972179600694,
+      "strain": 41.559333333333335,
+      "comp": 6.2339,
+      "COR": 0.9981,
+      "contact": 9.370463899999999,
+      "partial": false
+    }
+  }
+}
